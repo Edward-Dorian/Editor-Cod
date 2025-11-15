@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="/src/styles.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Editor App</title>
+        <script type="module" src="/src/main.ts" defer></script>
+    </head>
+
+    <body>
+        <main class="container">
+            <button id="pickFolder">Pick Folder</button>
+            <button id="goBack" hidden>Go Back</button>
+            <h4 id="currentPath">No folder selected</h4>
+            <ul id="file-list"></ul>
+            <hr />
+
+            <button id="filePick">Pick File</button>
+            <input id="fileName" type="text" />
+            <button id="fileGo">Open</button>
+            <button id="fileSave">Save</button>
+            <div id="fileCon" hidden></div>
+            <textarea id="textbox"></textarea>
+        </main>
+    </body>
+</html>
